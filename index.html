@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dayasagar Group | Buyer inquiry demo</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="workflow.js"></script>
+<script defer src="demo.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <img src="dayasagar-logo.jpg" alt="Dayasagar Group logo" width="62" height="62">
+    <div><p>Dayasagar Group <span>· Interview prototype</span></p><h1>Buyer inquiry desk</h1></div>
+  </header>
+  <div class="layout">
+    <section aria-labelledby="inquiry-title">
+      <h2 id="inquiry-title">Website inquiry</h2>
+      <p>2 BHK homes · 3 BHK homes · 5 BHK villas</p>
+      <form>
+        <label for="sample">Load a sample</label>
+        <select id="sample"><option value="visit">Ready to visit</option><option value="pricing">Comparing prices</option><option value="browse">Just browsing</option><option value="irrelevant">Unrelated pitch</option></select>
+        <label for="name">Name</label><input id="name" required maxlength="80">
+        <label for="email">Email</label><input id="email" type="email" required maxlength="160">
+        <label for="inquiry">What are you looking for?</label><textarea id="inquiry" rows="4" required maxlength="1200"></textarea>
+        <label class="check"><input id="consent" type="checkbox"> Allow follow-up about this inquiry</label>
+        <button id="submit" type="submit">Send inquiry</button>
+      </form>
+    </section>
+    <section aria-labelledby="crm-title">
+      <h2 id="crm-title">CRM workspace</h2>
+      <p id="mode">Extraction mode · Offline rules</p>
+      <div class="result" id="result" role="status">Send an inquiry to see the extracted details and routing decision.</div>
+      <div class="toolbar">
+        <button id="advance" type="button">Advance 24 hours</button>
+        <output id="clock">Demo clock · +0 hours</output>
+      </div>
+      <div role="status" id="events"></div>
+      <label class="check"><input id="archive" type="checkbox"> Include archived inquiries</label>
+      <div id="records"></div>
+    </section>
+  </div>
+  <p class="foot">CRM writes and follow-up deliveries are simulated in this browser session. Use fictional buyer details.</p>
+</main>
+</body>
+</html>
